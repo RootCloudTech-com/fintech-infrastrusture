@@ -3,7 +3,7 @@ terraform {
   backend "s3" {
     key            = "prod/terraform.state"
     bucket         = "rootcloudtech-terraform-backend-bucket"
-    region         = "us-west-2"
+    region         = "us-east-2"
     dynamodb_table = "rootcloudtech-terraform-state-locking"
   }
 }
